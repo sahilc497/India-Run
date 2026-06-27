@@ -1,0 +1,101 @@
+candidate_id,rank,score,reasoning
+CAND_0055905,1,138.0,8.1 years of experience matches the sweet spot; strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0077337,2,138.0,7.0 years of experience matches the sweet spot; strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0052682,3,132.0,6.6 years of experience matches the sweet spot; strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0079387,4,132.0,6.9 years of experience matches the sweet spot; strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0088025,5,132.0,8.6 years of experience matches the sweet spot; strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0046525,6,120.0,6.1 years of experience matches the sweet spot; strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0064326,7,120.0,7.6 years of experience matches the sweet spot; strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0096142,8,120.0,5.0 years of experience matches the sweet spot; strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0070398,9,115.0,7.2 years of experience matches the sweet spot; strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0081846,10,115.0,6.7 years of experience matches the sweet spot; strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0000031,11,114.0,6.0 years of experience matches the sweet spot; strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0010685,12,114.0,6.7 years of experience matches the sweet spot; strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0011687,13,114.0,7.8 years of experience matches the sweet spot; strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0039754,14,114.0,Highly experienced (16.2 years); strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0053591,15,114.0,5.3 years of experience matches the sweet spot; strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0075249,16,114.0,6.2 years of experience matches the sweet spot; strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0008425,17,110.0,7.8 years of experience matches the sweet spot; strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0000082,18,108.0,7.4 years of experience matches the sweet spot; strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0006418,19,108.0,5.7 years of experience matches the sweet spot; strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0078002,20,108.0,6.3 years of experience matches the sweet spot; strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0081053,21,108.0,5.4 years of experience matches the sweet spot; strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0005260,22,105.6,5.2 years of experience matches the sweet spot; strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0081686,23,105.6,6.0 years of experience matches the sweet spot; strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0017960,24,105.0,7.7 years of experience matches the sweet spot; strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0018499,25,105.0,7.2 years of experience matches the sweet spot; strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0028793,26,105.0,7.2 years of experience matches the sweet spot; strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0046064,27,105.0,8.9 years of experience matches the sweet spot; strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0050876,28,105.0,6.0 years of experience matches the sweet spot; strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0071974,29,105.0,7.8 years of experience matches the sweet spot; strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0005460,30,102.0,7.0 years of experience matches the sweet spot; strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0005538,31,102.0,5.9 years of experience matches the sweet spot; strong product company background; familiar with eval metrics like ndcg/mrr.
+CAND_0036184,32,102.0,6.0 years of experience matches the sweet spot; strong product company background; shipped vector search.
+CAND_0042100,33,102.0,7.3 years of experience matches the sweet spot; strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0075489,34,102.0,6.5 years of experience matches the sweet spot; strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0030031,35,100.8,5.7 years of experience matches the sweet spot; strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0002025,36,100.0,5.9 years of experience matches the sweet spot; strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0005649,37,100.0,7.4 years of experience matches the sweet spot; strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0007009,38,100.0,7.9 years of experience matches the sweet spot; strong product company background; shipped vector search.
+CAND_0007412,39,100.0,7.4 years of experience matches the sweet spot; strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0009691,40,100.0,6.2 years of experience matches the sweet spot; strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0010257,41,100.0,6.5 years of experience matches the sweet spot; strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0011162,42,100.0,5.8 years of experience matches the sweet spot; strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0031593,43,100.0,7.8 years of experience matches the sweet spot; strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0033713,44,100.0,6.9 years of experience matches the sweet spot; strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0040117,45,100.0,6.5 years of experience matches the sweet spot; strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0041669,46,100.0,8.0 years of experience matches the sweet spot; strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0048368,47,100.0,6.1 years of experience matches the sweet spot; strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0049896,48,100.0,7.3 years of experience matches the sweet spot; strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0058688,49,100.0,6.7 years of experience matches the sweet spot; strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0066376,50,100.0,5.7 years of experience matches the sweet spot; strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0068811,51,100.0,8.0 years of experience matches the sweet spot; strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0077285,52,100.0,5.5 years of experience matches the sweet spot; strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0086022,53,100.0,5.3 years of experience matches the sweet spot; strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0086151,54,100.0,7.7 years of experience matches the sweet spot; strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0095528,55,100.0,5.3 years of experience matches the sweet spot; strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0008295,56,96.0,6.5 years of experience matches the sweet spot; strong product company background; shipped vector search.
+CAND_0010179,57,96.0,5.9 years of experience matches the sweet spot; strong product company background; shipped vector search.
+CAND_0044883,58,96.0,6.3 years of experience matches the sweet spot; strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0061265,59,96.0,6.6 years of experience matches the sweet spot; strong product company background; shipped vector search.
+CAND_0073883,60,96.0,5.3 years of experience matches the sweet spot; strong product company background; shipped vector search.
+CAND_0076163,61,96.0,6.9 years of experience matches the sweet spot; strong product company background; shipped vector search.
+CAND_0079064,62,96.0,5.2 years of experience matches the sweet spot; strong product company background; shipped vector search.
+CAND_0006557,63,95.0,7.9 years of experience matches the sweet spot; strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0009024,64,95.0,5.2 years of experience matches the sweet spot; strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0009688,65,95.0,6.4 years of experience matches the sweet spot; strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0014005,66,95.0,7.6 years of experience matches the sweet spot; strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0015533,67,95.0,7.0 years of experience matches the sweet spot; strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0024116,68,95.0,7.7 years of experience matches the sweet spot; strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0041568,69,95.0,5.2 years of experience matches the sweet spot; strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0050291,70,95.0,5.9 years of experience matches the sweet spot; strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0050504,71,95.0,6.5 years of experience matches the sweet spot; strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0053695,72,95.0,5.8 years of experience matches the sweet spot; strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0062363,73,95.0,5.7 years of experience matches the sweet spot; strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0068139,74,95.0,7.1 years of experience matches the sweet spot; strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0069578,75,95.0,7.1 years of experience matches the sweet spot; strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0069905,76,95.0,6.6 years of experience matches the sweet spot; strong product company background; shipped vector search.
+CAND_0076381,77,95.0,7.6 years of experience matches the sweet spot; strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0076959,78,95.0,7.6 years of experience matches the sweet spot; strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0083307,79,95.0,7.8 years of experience matches the sweet spot; strong product company background; shipped vector search.
+CAND_0085968,80,95.0,5.6 years of experience matches the sweet spot; strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0094799,81,95.0,6.1 years of experience matches the sweet spot; strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0098657,82,95.0,5.0 years of experience matches the sweet spot; strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0037029,83,91.2,6.9 years of experience matches the sweet spot; strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0057563,84,91.2,6.8 years of experience matches the sweet spot; strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0060054,85,91.2,6.4 years of experience matches the sweet spot; strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0009162,86,90.0,6.5 years of experience matches the sweet spot; strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0010603,87,90.0,5.3 years of experience matches the sweet spot; strong product company background; shipped vector search.
+CAND_0011432,88,90.0,7.6 years of experience matches the sweet spot; strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0013440,89,90.0,7.2 years of experience matches the sweet spot; strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0013536,90,90.0,Highly experienced (14.1 years); strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0016565,91,90.0,7.1 years of experience matches the sweet spot; strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0018293,92,90.0,5.6 years of experience matches the sweet spot; strong product company background; shipped vector search.
+CAND_0018396,93,90.0,5.3 years of experience matches the sweet spot; strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0018549,94,90.0,6.8 years of experience matches the sweet spot; strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0020721,95,90.0,6.9 years of experience matches the sweet spot; strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0022870,96,90.0,6.7 years of experience matches the sweet spot; strong product company background; shipped vector search.
+CAND_0023093,97,90.0,5.1 years of experience matches the sweet spot; strong product company background; shipped vector search.
+CAND_0023876,98,90.0,6.8 years of experience matches the sweet spot; strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0024466,99,90.0,5.2 years of experience matches the sweet spot; strong product company background; shipped vector search; familiar with eval metrics like ndcg/mrr.
+CAND_0024878,100,90.0,5.7 years of experience matches the sweet spot; strong product company background; shipped vector search.

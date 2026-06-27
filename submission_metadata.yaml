@@ -1,0 +1,14 @@
+team_name: ""
+primary_contact_name: ""
+primary_contact_email: ""
+primary_contact_phone: ""
+github_repo_url: "https://github.com/sahilc497/India-Run"
+sandbox_demo_link: ""
+ai_tools_declared: 
+  - "Claude"
+  - "Gemini"
+compute_environment_summary: "Local CPU"
+team_members:
+  - name: ""
+    email: ""
+methodology_summary: "Heuristic-based ranking approach enforcing strict hackathon compute constraints (5 minutes CPU, no LLM API calls). The ranker evaluates candidates based on explicitly requested AI/Vector DB skills, 5-9 years of experience, product company background, and aggressively down-weights candidates using behavioral signals (e.g. low recruiter response rate) to optimize for actual candidate availability."
